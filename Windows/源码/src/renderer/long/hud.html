@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>长截屏</title>
+  <link rel="stylesheet" href="hud.css">
+</head>
+<body>
+  <div class="card">
+    <div class="head">
+      <div class="title"><span class="dot"></span>长截屏</div>
+      <div class="sub" id="sub">准备中…</div>
+    </div>
+    <div class="preview"><img id="preview" alt="" draggable="false"></div>
+    <div class="info" id="info">等待第一帧画面…</div>
+    <div class="hint">滚动页面自动拼接 · Esc 取消 / Enter 完成</div>
+    <div class="btns">
+      <button id="cancel" class="btn">取消</button>
+      <button id="done" class="btn primary">完成</button>
+    </div>
+  </div>
+  <script src="hud.js"></script>
+</body>
+</html>

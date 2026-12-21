@@ -1,0 +1,79 @@
+{
+  "name": "jianying",
+  "productName": "剪影",
+  "version": "3.2.0",
+  "description": "剪影 Windows 版 - 本地截图、标注、贴图与长截屏工具",
+  "main": "src/main/main.js",
+  "author": "Jianying",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "icon": "node scripts/make-icon.js",
+    "test": "node scripts/test-algo.js",
+    "pack": "npm run icon && electron-builder --win dir --x64",
+    "dist": "npm run icon && electron-builder --win nsis --x64"
+  },
+  "dependencies": {
+    "tesseract.js": "7.0.0"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "png-to-ico": "3.0.2",
+    "resedit": "2.0.3"
+  },
+  "build": {
+    "appId": "com.local.jianying.windows",
+    "productName": "剪影",
+    "copyright": "剪影",
+    "directories": {
+      "output": "../安装包",
+      "buildResources": "assets"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json",
+      "!node_modules/tesseract.js/docs/**",
+      "!node_modules/tesseract.js/examples/**",
+      "!node_modules/tesseract.js/tests/**"
+    ],
+    "asarUnpack": [
+      "node_modules/**/*",
+      "assets/**/*",
+      "src/main/win-active.ps1"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico",
+      "signAndEditExecutable": false,
+      "artifactName": "剪影-${version}-Windows-Setup.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "剪影",
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico",
+      "installerHeaderIcon": "assets/icon.ico",
+      "unicode": true,
+      "language": "2052",
+      "artifactName": "剪影-${version}-Windows-Setup.${ext}"
+    },
+    "afterPack": "scripts/afterPack.js",
+    "toolsets": {
+      "nsis": "1.2.1"
+    }
+  }
+}

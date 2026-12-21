@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; width: 100%; height: 100%;
+  overflow: hidden; background: transparent;
+  font-family: "Microsoft YaHei UI", "Microsoft YaHei", "Segoe UI", sans-serif;
+  user-select: none; -webkit-user-select: none;
+}
+#wrap { position: relative; width: 100%; height: 100%; }
+#pin-canvas {
+  position: absolute; left: 0; top: 0; width: 100%; height: 100%;
+  display: block;
+  outline: 1px solid rgba(255, 255, 255, 0.45);
+  outline-offset: -1px;
+  cursor: move;
+}
+.handle { position: absolute; z-index: 5; }
+.handle.n { left: 8px; right: 8px; top: 0; height: 6px; cursor: ns-resize; }
+.handle.s { left: 8px; right: 8px; bottom: 0; height: 6px; cursor: ns-resize; }
+.handle.e { top: 8px; bottom: 8px; right: 0; width: 6px; cursor: ew-resize; }
+.handle.w { top: 8px; bottom: 8px; left: 0; width: 6px; cursor: ew-resize; }
+.handle.nw { left: 0; top: 0; width: 12px; height: 12px; cursor: nwse-resize; }
+.handle.ne { right: 0; top: 0; width: 12px; height: 12px; cursor: nesw-resize; }
+.handle.se { right: 0; bottom: 0; width: 12px; height: 12px; cursor: nwse-resize; }
+.handle.sw { left: 0; bottom: 0; width: 12px; height: 12px; cursor: nesw-resize; }
+#toast {
+  position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
+  padding: 4px 10px; border-radius: 999px; background: rgba(20, 23, 29, 0.82);
+  color: #fff; font-size: 11px; pointer-events: none; white-space: nowrap;
+}
+.hidden { display: none !important; }

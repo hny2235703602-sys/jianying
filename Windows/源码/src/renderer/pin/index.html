@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>剪影贴图</title>
+  <link rel="stylesheet" href="pin.css">
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="pin-canvas"></canvas>
+    <div class="handle n" data-edge="n"></div>
+    <div class="handle s" data-edge="s"></div>
+    <div class="handle e" data-edge="e"></div>
+    <div class="handle w" data-edge="w"></div>
+    <div class="handle nw" data-edge="nw"></div>
+    <div class="handle ne" data-edge="ne"></div>
+    <div class="handle se" data-edge="se"></div>
+    <div class="handle sw" data-edge="sw"></div>
+    <div id="toast" class="hidden"></div>
+  </div>
+  <script src="pin.js"></script>
+</body>
+</html>

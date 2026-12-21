@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>文字识别结果 - 剪影</title>
+  <link rel="stylesheet" href="ocr.css">
+</head>
+<body>
+  <div class="top">
+    <div class="title">文字识别结果</div>
+    <div class="sub" id="sub">正在识别…</div>
+  </div>
+  <div class="body">
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <div id="progress">正在准备识别引擎…</div>
+    </div>
+    <textarea id="text" class="hidden" readonly spellcheck="false" placeholder="未识别到文字"></textarea>
+  </div>
+  <div class="foot">
+    <div class="hint" id="hint">识别到文字后会自动复制到剪贴板</div>
+    <div class="btns">
+      <button id="copy" class="btn primary" disabled>复制文字</button>
+      <button id="close" class="btn">关闭</button>
+    </div>
+  </div>
+  <script src="ocr.js"></script>
+</body>
+</html>

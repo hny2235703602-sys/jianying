@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>剪影</title>
+  <link rel="stylesheet" href="snip.css">
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <div id="hint" class="hidden"></div>
+  <div id="toolbar" class="hidden"></div>
+  <div id="popup" class="hidden"></div>
+  <div id="loupe" class="hidden">
+    <canvas id="loupe-canvas" width="110" height="110"></canvas>
+    <div id="loupe-side">
+      <div id="loupe-pos">0, 0</div>
+      <div class="loupe-color-row"><span id="loupe-swatch"></span><span id="loupe-color">#000000</span></div>
+      <div id="loupe-hint">C 复制颜色<br>Shift 切 RGB/HEX</div>
+    </div>
+  </div>
+  <div id="text-editor" class="hidden">
+    <input id="text-input" type="text" autocomplete="off" spellcheck="false" placeholder="输入文字，回车确认">
+  </div>
+  <div id="size-tip" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+  <script src="../common/render.js"></script>
+  <script src="../common/icons.js"></script>
+  <script src="snip.js"></script>
+</body>
+</html>
