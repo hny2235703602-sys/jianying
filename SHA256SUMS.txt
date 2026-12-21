@@ -1,2 +1,2 @@
 c1fb2e20519c5f44ee25d2fc471133af1277de93271dbcfdd6a1bd71f6a59c3b  macOS/剪影.pkg
-942d234154897fdd8a9516483392730f21354fae8558b4ca84940d57cba819c9  Windows/剪影-3.2.0-Windows-Setup.exe
+1d78ed9a7e8a80eac0b80fcdb7bdea487c185ecf89f877c252dcd0a01b236e6e  Windows/剪影-3.3.0-Windows-Setup.exe

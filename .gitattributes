@@ -1,8 +1,6 @@
-# Git LFS：Windows 安装包约 133 MB，超过 GitHub 普通文件 100 MB 限制
-*.exe filter=lfs diff=lfs merge=lfs -text
-
 # 二进制文件
 *.pkg binary
+*.exe binary
 *.icns binary
 *.ico binary
 *.png binary

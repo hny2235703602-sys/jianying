@@ -1,0 +1,31 @@
+#pragma code_page(65001)
+#include <windows.h>
+
+1 ICON "app.ico"
+1 24 "app.manifest"
+
+1 VERSIONINFO
+FILEVERSION 3,3,0,0
+PRODUCTVERSION 3,3,0,0
+FILEOS 0x40004L
+FILETYPE 0x1L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080404b0"
+    BEGIN
+      VALUE "CompanyName", "剪影"
+      VALUE "FileDescription", "剪影 - 本地截图、标注、贴图与长截屏工具（Windows 原生版）"
+      VALUE "FileVersion", "3.3.0"
+      VALUE "InternalName", "Jianying"
+      VALUE "LegalCopyright", "剪影"
+      VALUE "OriginalFilename", "剪影.exe"
+      VALUE "ProductName", "剪影"
+      VALUE "ProductVersion", "3.3.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x804, 1200
+  END
+END
