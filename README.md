@@ -10,9 +10,11 @@
 
 | 平台 | 安装包 | 说明 |
 | --- | --- | --- |
-| macOS 12+ | [`macOS/剪影.pkg`](macOS/剪影.pkg) · [Release 下载](https://github.com/hny2235703602-sys/jianying/releases/download/v3.2.0/剪影.pkg) | 菜单栏常驻，Swift + Cocoa 原生应用，约 0.2 MB |
-| Windows 10/11 x64 | [`Windows/剪影-3.2.0-Windows-Setup.exe`](Windows/剪影-3.2.0-Windows-Setup.exe) · [Release 下载](https://github.com/hny2235703602-sys/jianying/releases/download/v3.2.0/剪影-3.2.0-Windows-Setup.exe) | 托盘常驻，Electron 应用，约 133 MB，内置离线 OCR 模型 |
+| macOS 12+ | [`macOS/剪影.pkg`](macOS/剪影.pkg) · [Release 下载](https://github.com/hny2235703602-sys/jianying/releases/download/v3.2.0/Jianying-3.2.0-macOS.pkg) | 菜单栏常驻，Swift + Cocoa 原生应用，约 0.2 MB |
+| Windows 10/11 x64 | [`Windows/剪影-3.2.0-Windows-Setup.exe`](Windows/剪影-3.2.0-Windows-Setup.exe) · [Release 下载](https://github.com/hny2235703602-sys/jianying/releases/download/v3.2.0/Jianying-3.2.0-Windows-Setup.exe) | 托盘常驻，Electron 应用，约 133 MB，内置离线 OCR 模型 |
 
+> Release 中的下载资源使用英文文件名：`Jianying-3.2.0-macOS.pkg` 与 `Jianying-3.2.0-Windows-Setup.exe`，与仓库内文件内容一致。
+>
 > Windows 安装包约 133 MB，超过 GitHub 普通文件 100 MB 限制，仓库内通过 **Git LFS** 保存：直接点击上面的 Release 链接下载最方便；若 `git clone` 后需要使用安装包，请先安装 `git-lfs` 并执行 `git lfs pull`。
 >
 > 两个安装包均未做商业代码签名：macOS 首次打开若被 Gatekeeper 拦截，请右键「打开」或在「系统设置 → 隐私与安全性」中放行；Windows 若出现 SmartScreen 提示，点击「更多信息 → 仍要运行」。
